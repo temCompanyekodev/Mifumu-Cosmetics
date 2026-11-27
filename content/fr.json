@@ -1,0 +1,77 @@
+{
+  "Nav": {
+    "home": "Accueil",
+    "products": "Produits",
+    "about": "Mifumu Cosmetics",
+    "cart": "Panier"
+  },
+  "HomePage": {
+    "title": "Faites pousser vos cheveux naturellement",
+    "desc": "Formules intensives conçues pour stimuler la croissance, renforcer la racine et transformer vos cheveux.",
+    "cta": "Acheter maintenant",
+    "ctaSecondary": "Notre histoire",
+    "benefitsLabel": "Résultat Réel",
+    "benefitsTitle": "Résultats visibles, cheveux transformés",
+    "b1": "Stimule la croissance",
+    "b2": "Réduit la chute",
+    "b3": "Renforce depuis la racine",
+    "catalogTitle": "Notre Collection",
+    "catalogMore": "Voir plus de produits"
+  },
+  "Shop": {
+    "title": "Notre Collection",
+    "intro": "Des formules naturelles inspirées des traditions africaines pour la croissance, l'hydratation et le soin des cheveux.",
+    "empty": "Aucun produit disponible.",
+    "detail": "Détail du produit",
+    "category": "Catégorie",
+    "add": "Ajouter au panier",
+    "buy": "Acheter maintenant",
+    "stores": "Points de vente à Malabo",
+    "storesDesc": "Trouvez nos produits autorisés près de chez vous."
+  },
+  "About": {
+    "kicker": "Notre Histoire",
+    "intro": "MIFUMU est née d'un besoin réel de trouver des produits capillaires efficaces. Nous aidons chacun à retrouver confiance en ses cheveux grâce à des produits sûrs et des soins naturels.",
+    "v1": "Notre histoire",
+    "d1": "Nous sommes nés de la recherche de soins capillaires efficaces qui respectent la nature des cheveux.",
+    "v2": "Soin conscient",
+    "d2": "Nous créons des formules soignées à base d'ingrédients naturels pour accompagner une routine saine.",
+    "v3": "Inspiration africaine",
+    "d3": "Les ingrédients et les savoir-faire traditionnels africains nous inspirent, associés aux soins capillaires actuels."
+  },
+  "Footer": {
+    "rights": "Tous droits réservés",
+    "madeBy": "Créé par EKODEV",
+    "followUs": "Suivez-nous",
+    "freeShipping": "Livraison gratuite dès 35.000 XAF",
+    "home": "Accueil",
+    "products": "Produits",
+    "about": "Notre histoire",
+    "cart": "Panier"
+  },
+  "Cart": {
+    "title": "Mon Panier",
+    "empty": "Votre panier est vide",
+    "total": "Total",
+    "order": "Passer la Commande",
+    "shop": "Découvrir les produits",
+    "summary": "Résumé de commande",
+    "subtotal": "Sous-total",
+    "continue": "Continuer mes achats"
+  },
+  "Checkout": {
+    "title": "Confirmer la Commande",
+    "name": "Nom complet *",
+    "phone": "Téléphone / WhatsApp *",
+    "country": "Pays *",
+    "city": "Ville *",
+    "neighborhood": "Quartier / Zone *",
+    "note": "Notes (optionnel)",
+    "confirm": "Envoyer la commande via WhatsApp"
+  },
+  "LocaleSwitcher": {
+    "label": "Langue",
+    "es": "Español",
+    "fr": "Français"
+  }
+}

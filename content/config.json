@@ -1,0 +1,27 @@
+{
+  "brand": {
+    "name": "Mifumu Cosmetics",
+    "domain": "https://mifumucosmetics.com",
+    "logo": "/img/logo.png",
+    "slogan": "Growth | Strength | Hydration"
+  },
+  "contact": {
+    "whatsapp": "212765810495",
+    "email": "info@mifumucosmetics.com",
+    "instagram": "https://instagram.com/mifumu_cosmetics"
+  },
+  "locale": {
+    "available": ["es", "fr"],
+    "default": "es"
+  },
+  "currency": {
+    "available": ["XAF", "EUR", "MAD"],
+    "default": "XAF",
+    "symbols": { "XAF": "FCFA", "EUR": "€", "MAD": "DH" },
+    "locales": { "XAF": "es-GQ", "EUR": "de-DE", "MAD": "fr-MA" }
+  },
+  "shipping": {
+    "freeThresholdXAF": 35000,
+    "countries": ["Guinea Ecuatorial", "España", "Marruecos", "Francia"]
+  }
+}

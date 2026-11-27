@@ -1,0 +1,17 @@
+import { getLocale, getTranslations } from 'next-intl/server';
+import { Link } from '@/i18n/navigation';
+import { ProductGrid } from '@/components/ProductGrid';
+import { HomeHero } from '@/components/HomeHero';
+import { config } from '@/lib/site-config';
+import { getFreeShippingThresholdXAF } from '@/lib/site-config';
+import { formatPrice } from '@/lib/i18n';
+
+export default async function HomePage() {
+  const t = await getTranslations('HomePage');
+  const locale = await getLocale();
+  return <div>
+    <HomeHero brand={config.brand.name} title={t('title')} description={t('desc')} cta={t('cta')} secondaryCta={t('ctaSecondary')} />
+    <section className="bg-white py-20 md:py-28"><div className="mx-auto grid max-w-6xl items-center gap-12 px-6 md:grid-cols-2 md:gap-20"><div><p className="mb-5 text-xs font-black uppercase tracking-[.35em] text-green-800">{t('benefitsLabel')}</p><h2 className="text-3xl font-black uppercase leading-tight tracking-tight md:text-5xl">{t('benefitsTitle')}</h2><p className="mt-6 leading-relaxed text-stone-600">{t('desc')}</p></div><ul className="space-y-4">{['b1','b2','b3'].map((key) => <li key={key} className="rounded-2xl border border-stone-100 bg-stone-50 p-6 text-xs font-black uppercase tracking-widest">✦　{t(key)}</li>)}</ul></div></section>
+    <section className="bg-white px-6 pb-24"><div className="mx-auto max-w-7xl"><div className="mb-12 text-center"><p className="mb-3 text-xs font-bold uppercase tracking-[.4em] text-green-800">Mifumu Cosmetics</p><h2 className="text-3xl font-black uppercase tracking-tight">{t('catalogTitle')}</h2></div><ProductGrid limit={4}/><div className="mt-12 text-center"><Link href="/productos" className="inline-flex rounded-full bg-black px-7 py-3 text-xs font-bold uppercase tracking-widest text-white transition hover:bg-green-900">{t('catalogMore')}　→</Link></div><p className="mt-14 text-center text-xs text-stone-400">{locale === 'fr' ? 'Livraison gratuite dès' : 'Envío gratis desde'} {formatPrice(getFreeShippingThresholdXAF(), 'XAF')}</p></div></section>
+  </div>;
+}

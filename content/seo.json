@@ -1,0 +1,30 @@
+{
+  "default": {
+    "es": {
+      "title": "Mifumu Cosmetics | Cuidado Capilar Orgánico Premium",
+      "description": "Tratamientos capilares orgánicos con aceites premium. Restaura el brillo y la salud de tu cabello."
+    },
+    "fr": {
+      "title": "Mifumu Cosmetics | Soin Capillaire Bio Premium",
+      "description": "Traitements capillaires biologiques aux huiles premium. Restaurez la brillance et la santé de vos cheveux."
+    }
+  },
+  "pages": {
+    "home": {
+      "es": { "title": "Mifumu Cosmetics | Cuidado Capilar Orgánico Premium", "description": "Fórmulas intensivas para el crecimiento capilar natural." },
+      "fr": { "title": "Mifumu Cosmetics | Soin Capillaire Bio Premium", "description": "Formules intensives pour la pousse naturelle des cheveux." }
+    },
+    "products": {
+      "es": { "title": "Nuestros Productos | Mifumu Cosmetics", "description": "Descubre la colección completa de productos capilares orgánicos." },
+      "fr": { "title": "Nos Produits | Mifumu Cosmetics", "description": "Découvrez la collection complète de soins capillaires bio." }
+    },
+    "about": {
+      "es": { "title": "Nuestra Historia | Mifumu Cosmetics", "description": "Descubre la historia de Mifumu Cosmetics." },
+      "fr": { "title": "Notre Histoire | Mifumu Cosmetics", "description": "Découvrez l'histoire de Mifumu Cosmetics." }
+    },
+    "cart": {
+      "es": { "title": "Tu Cesta | Mifumu Cosmetics", "description": "Revisa los productos de tu cesta." },
+      "fr": { "title": "Votre Panier | Mifumu Cosmetics", "description": "Vérifiez les produits de votre panier." }
+    }
+  }
+}

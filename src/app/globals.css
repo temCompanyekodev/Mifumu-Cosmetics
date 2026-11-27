@@ -1,0 +1,167 @@
+@import "tailwindcss";
+@import "swiper/css";
+@import "swiper/css/effect-fade";
+@import "swiper/css/pagination";
+
+/* ------------------------------------------------------------
+   Variables de Mifumu (paleta de la marca)
+   ------------------------------------------------------------ */
+:root {
+  --mifumu-green: #1B4332;
+  --mifumu-milk: #FDFBF7;
+  --mifumu-black: #0A0A0A;
+  --mifumu-gold: #C5A059;
+
+  /* Variables shadcn/ui (base stone) */
+  --background: 0 0% 99%;
+  --foreground: 20 14% 4%;
+  --card: 0 0% 100%;
+  --card-foreground: 20 14% 4%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 20 14% 4%;
+  --primary: 154 47% 18%;
+  --primary-foreground: 60 9% 98%;
+  --secondary: 60 5% 96%;
+  --secondary-foreground: 24 10% 10%;
+  --muted: 60 5% 96%;
+  --muted-foreground: 25 5% 45%;
+  --accent: 60 5% 96%;
+  --accent-foreground: 24 10% 10%;
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 60 9% 98%;
+  --border: 20 6% 90%;
+  --input: 20 6% 90%;
+  --ring: 154 47% 18%;
+  --radius: 0.75rem;
+}
+
+.dark {
+  --background: 20 14% 4%;
+  --foreground: 60 9% 98%;
+  --card: 24 10% 10%;
+  --card-foreground: 60 9% 98%;
+  --popover: 24 10% 10%;
+  --popover-foreground: 60 9% 98%;
+  --primary: 60 9% 98%;
+  --primary-foreground: 24 10% 10%;
+  --secondary: 12 6% 15%;
+  --secondary-foreground: 60 9% 98%;
+  --muted: 12 6% 15%;
+  --muted-foreground: 24 5% 65%;
+  --accent: 12 6% 15%;
+  --accent-foreground: 60 9% 98%;
+  --destructive: 0 63% 31%;
+  --destructive-foreground: 60 9% 98%;
+  --border: 12 6% 15%;
+  --input: 12 6% 15%;
+  --ring: 24 5% 65%;
+}
+
+/* ------------------------------------------------------------
+   Mapeo de variables al sistema de Tailwind 4
+   ------------------------------------------------------------ */
+@theme inline {
+  --color-background: hsl(var(--background));
+  --color-foreground: hsl(var(--foreground));
+  --color-card: hsl(var(--card));
+  --color-card-foreground: hsl(var(--card-foreground));
+  --color-popover: hsl(var(--popover));
+  --color-popover-foreground: hsl(var(--popover-foreground));
+  --color-primary: hsl(var(--primary));
+  --color-primary-foreground: hsl(var(--primary-foreground));
+  --color-secondary: hsl(var(--secondary));
+  --color-secondary-foreground: hsl(var(--secondary-foreground));
+  --color-muted: hsl(var(--muted));
+  --color-muted-foreground: hsl(var(--muted-foreground));
+  --color-accent: hsl(var(--accent));
+  --color-accent-foreground: hsl(var(--accent-foreground));
+  --color-destructive: hsl(var(--destructive));
+  --color-destructive-foreground: hsl(var(--destructive-foreground));
+  --color-border: hsl(var(--border));
+  --color-input: hsl(var(--input));
+  --color-ring: hsl(var(--ring));
+  --radius-lg: var(--radius);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-sm: calc(var(--radius) - 4px);
+}
+
+/* ------------------------------------------------------------
+   Estilos base
+   ------------------------------------------------------------ */
+@layer base {
+  * {
+    border-color: hsl(var(--border));
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--mifumu-milk);
+    color: var(--mifumu-black);
+    font-family: system-ui, -apple-system, 'Plus Jakarta Sans', 'Segoe UI', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    text-wrap: balance;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+}
+
+/* ------------------------------------------------------------
+   Utilidades custom de Mifumu
+   ------------------------------------------------------------ */
+@layer utilities {
+  .text-mifumu-green { color: var(--mifumu-green); }
+  .text-mifumu-gold { color: var(--mifumu-gold); }
+  .bg-mifumu-green { background-color: var(--mifumu-green); }
+  .bg-mifumu-milk { background-color: var(--mifumu-milk); }
+  .border-mifumu-gold { border-color: var(--mifumu-gold); }
+}
+
+.home-hero .swiper-pagination {
+  bottom: 28px !important;
+  z-index: 10;
+}
+
+.home-hero .swiper,
+.home-hero .swiper-wrapper,
+.home-hero .swiper-slide {
+  height: 100%;
+  width: 100%;
+}
+
+/* Swiper's own .swiper rule sets position: relative. Keep it as a full-bleed
+   background layer so it never becomes a flex column beside the hero copy. */
+.home-hero .swiper {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.home-hero .swiper-slide {
+  position: relative;
+}
+
+.home-hero .swiper-pagination-bullet {
+  width: 26px;
+  height: 2px;
+  margin: 0 4px !important;
+  border-radius: 999px;
+  background: white;
+  opacity: 0.5;
+  transition: width 250ms ease, opacity 250ms ease;
+}
+
+.home-hero .swiper-pagination-bullet-active {
+  width: 42px;
+  opacity: 1;
+}

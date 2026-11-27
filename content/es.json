@@ -1,0 +1,77 @@
+{
+  "Nav": {
+    "home": "Inicio",
+    "products": "Productos",
+    "about": "Mifumu Cosmetics",
+    "cart": "Carrito"
+  },
+  "HomePage": {
+    "title": "Haz crecer tu cabello de forma natural",
+    "desc": "Fórmulas intensivas diseñadas para estimular el crecimiento, fortalecer la raíz y transformar tu cabello.",
+    "cta": "Comprar ahora",
+    "ctaSecondary": "Conoce nuestra historia",
+    "benefitsLabel": "Resultado Real",
+    "benefitsTitle": "Resultados visibles, cabello transformado",
+    "b1": "Estimula el crecimiento",
+    "b2": "Reduce la caída",
+    "b3": "Fortalece desde la raíz",
+    "catalogTitle": "Nuestra Colección",
+    "catalogMore": "Ver más productos"
+  },
+  "Shop": {
+    "title": "Nuestra Colección",
+    "intro": "Fórmulas naturales con ingredientes inspirados en la tradición africana para el crecimiento, la hidratación y el cuidado del cabello.",
+    "empty": "No hay productos disponibles.",
+    "detail": "Detalle del producto",
+    "category": "Categoría",
+    "add": "Añadir al carrito",
+    "buy": "Comprar ahora",
+    "stores": "Puntos de venta en Malabo",
+    "storesDesc": "Encuentra nuestros productos autorizados cerca de ti."
+  },
+  "About": {
+    "kicker": "Nuestra Historia",
+    "intro": "MIFUMU nació de una necesidad real de encontrar productos eficaces para el cabello. Ayudamos a cada persona a recuperar la confianza en su cabello con productos seguros y cuidados naturales.",
+    "v1": "Nuestra historia",
+    "d1": "Nacimos de la búsqueda de productos capilares eficaces que respeten la naturaleza del cabello.",
+    "v2": "Cuidado consciente",
+    "d2": "Creamos fórmulas cuidadosas con ingredientes naturales para acompañar una rutina saludable.",
+    "v3": "Inspiración africana",
+    "d3": "Nos inspiran los ingredientes y saberes tradicionales africanos, unidos al cuidado capilar actual."
+  },
+  "Footer": {
+    "rights": "Todos los derechos reservados",
+    "madeBy": "Hecho por EKODEV",
+    "followUs": "Síguenos",
+    "freeShipping": "Envío gratis desde 35.000 XAF",
+    "home": "Inicio",
+    "products": "Productos",
+    "about": "Nosotros",
+    "cart": "Carrito"
+  },
+  "Cart": {
+    "title": "Tu Cesta",
+    "empty": "Tu cesta está vacía",
+    "total": "Total",
+    "order": "Realizar Pedido",
+    "shop": "Descubrir productos",
+    "summary": "Resumen del pedido",
+    "subtotal": "Subtotal",
+    "continue": "Seguir comprando"
+  },
+  "Checkout": {
+    "title": "Confirmar Pedido",
+    "name": "Nombre completo *",
+    "phone": "Teléfono / WhatsApp *",
+    "country": "País *",
+    "city": "Ciudad *",
+    "neighborhood": "Barrio / Zona *",
+    "note": "Notas (opcional)",
+    "confirm": "Enviar pedido por WhatsApp"
+  },
+  "LocaleSwitcher": {
+    "label": "Idioma",
+    "es": "Español",
+    "fr": "Français"
+  }
+}
