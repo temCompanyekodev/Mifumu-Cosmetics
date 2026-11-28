@@ -1,2 +1,5 @@
 *
 !.gitignore
+!vitrina_mifumu/
+vitrina_mifumu/*
+!vitrina_mifumu/*.webp
