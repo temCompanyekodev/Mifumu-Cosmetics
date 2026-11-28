@@ -5,7 +5,7 @@ import { useTranslations } from 'next-intl';
 import { LocaleSwitcher } from './LocaleSwitcher';
 import { CurrencySwitcher } from './CurrencySwitcher';
 import { CartButton } from './CartButton';
-import { Menu } from 'lucide-react';
+import { Menu, MessageCircle } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import {
   Sheet,
@@ -14,6 +14,26 @@ import {
   SheetTrigger,
 } from '@/components/ui/sheet';
 import { config } from '@/lib/site-config';
+
+function InstagramIcon() {
+  return (
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      className="h-4 w-4"
+      aria-hidden="true"
+    >
+      <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+      <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+      <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+    </svg>
+  );
+}
 
 export function Header() {
   const t = useTranslations('Nav');
@@ -60,20 +80,26 @@ export function Header() {
                 ))}
               </div>
 
-              <div className="mt-12 pt-6 border-t border-stone-100 space-y-2 text-xs text-stone-600">
+              <div className="mt-auto grid grid-cols-2 gap-3 border-t border-stone-100 pt-6">
                 <a
                   href={`https://wa.me/${config.contact.whatsapp}`}
                   target="_blank"
-                  className="block hover:text-green-900"
+                  rel="noopener noreferrer"
+                  aria-label="WhatsApp"
+                  className="flex items-center justify-center gap-2 rounded-xl border border-stone-200 px-3 py-3 text-xs font-bold text-stone-700 transition-colors hover:border-green-700 hover:text-green-800"
                 >
-                  WhatsApp: +{config.contact.whatsapp}
+                  <MessageCircle className="h-4 w-4" aria-hidden="true" />
+                  <span>WhatsApp</span>
                 </a>
                 <a
                   href={config.contact.instagram}
                   target="_blank"
-                  className="block hover:text-green-900"
+                  rel="noopener noreferrer"
+                  aria-label="Instagram"
+                  className="flex items-center justify-center gap-2 rounded-xl border border-stone-200 px-3 py-3 text-xs font-bold text-stone-700 transition-colors hover:border-pink-500 hover:text-pink-600"
                 >
-                  Instagram
+                  <InstagramIcon />
+                  <span>Instagram</span>
                 </a>
               </div>
             </SheetContent>
