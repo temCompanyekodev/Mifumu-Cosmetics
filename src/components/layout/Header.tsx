@@ -1,7 +1,9 @@
 'use client';
 
 import { Link } from '@/i18n/navigation';
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
+import { ChristmasMenuLabel } from '@/components/ChristmasMenuLabel';
+import { christmasWhatsAppUrl } from '@/lib/christmas-whatsapp';
 import { LocaleSwitcher } from './LocaleSwitcher';
 import { CurrencySwitcher } from './CurrencySwitcher';
 import { CartButton } from './CartButton';
@@ -37,9 +39,11 @@ function InstagramIcon() {
 
 export function Header() {
   const t = useTranslations('Nav');
+  const locale = useLocale();
 
   const links = [
     { href: '/' as const, label: t('home') },
+    { href: '/ofertas' as const, label: <ChristmasMenuLabel locale={locale} /> },
     { href: '/productos' as const, label: t('products') },
     { href: '/sobremifumu' as const, label: t('about') },
   ];
@@ -82,7 +86,7 @@ export function Header() {
 
               <div className="mt-auto grid grid-cols-2 gap-3 border-t border-stone-100 pt-6">
                 <a
-                  href={`https://wa.me/${config.contact.whatsapp}`}
+                  href={christmasWhatsAppUrl(locale)}
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="WhatsApp"

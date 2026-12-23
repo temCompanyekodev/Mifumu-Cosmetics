@@ -1,0 +1,104 @@
+.bar {
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background: #123b2d;
+  color: #fff4d6;
+  border-bottom: 1px solid #c5a059;
+}
+
+.viewport {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.track, .group, .item, .product {
+  display: flex;
+  align-items: center;
+}
+
+.track {
+  width: max-content;
+  animation: scroll 96s linear infinite;
+}
+
+.group {
+  min-width: 100vw;
+  justify-content: space-around;
+}
+
+.item {
+  flex: 0 0 auto;
+  gap: 1rem;
+  padding: 0.7rem 1.25rem;
+  white-space: nowrap;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.product {
+  flex: 0 0 auto;
+  gap: 0.65rem;
+  padding: 0.45rem 1.25rem;
+  white-space: nowrap;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.product:hover, .product:focus-visible {
+  background: #20513e;
+  color: #fff4d6;
+}
+
+.discount {
+  border-radius: 999px;
+  background: #a9202e;
+  color: white;
+  padding: 0.2rem 0.5rem;
+  font-size: 0.7rem;
+  font-weight: 800;
+}
+
+.previous {
+  color: #d0d9cf;
+  font-weight: 500;
+}
+
+.current {
+  color: #f2ca73;
+  font-weight: 800;
+}
+
+.star { color: #f2ca73; }
+.paused, .bar:hover .track, .bar:focus-within .track { animation-play-state: paused; }
+
+.control {
+  flex: 0 0 auto;
+  padding: 0.4rem 0.9rem;
+  color: #f2ca73;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.details {
+  flex: 0 0 auto;
+  padding: 0.5rem 0.75rem;
+  color: #f2ca73;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@keyframes scroll {
+  to { transform: translateX(-50%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .track { animation: none; }
+  .viewport { overflow-x: auto; }
+  .control { display: none; }
+}

@@ -8,6 +8,7 @@ import { Header } from '@/components/layout/Header';
 import { Footer } from '@/components/layout/Footer';
 import { WhatsAppFloat } from '@/components/layout/WhatsAppFloat';
 import { JsonLd } from '@/components/JsonLd';
+import { ChristmasAnnouncement } from '@/components/ChristmasAnnouncement';
 import {
   buildMetadata,
   buildOrganizationJsonLd,
@@ -54,6 +55,7 @@ export default async function LocaleLayout({
       </head>
       <body className="bg-[#FDFBF7] text-[#0A0A0A] antialiased overflow-x-hidden">
         <NextIntlClientProvider messages={messages}>
+          <ChristmasAnnouncement locale={locale} />
           <Header />
           <main className="min-h-[60vh]">{children}</main>
           <Footer />

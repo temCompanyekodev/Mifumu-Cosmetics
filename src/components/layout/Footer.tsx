@@ -1,4 +1,5 @@
-﻿import { getTranslations } from 'next-intl/server';
+﻿import { getLocale, getTranslations } from 'next-intl/server';
+import { christmasWhatsAppUrl } from '@/lib/christmas-whatsapp';
 import { config } from '@/lib/site-config';
 import { MessageCircle } from 'lucide-react';
 import { Link } from '@/i18n/navigation';
@@ -25,6 +26,7 @@ function InstagramIcon({ className }: { className?: string }) {
 
 export async function Footer() {
   const t = await getTranslations('Footer');
+  const locale = await getLocale();
   const year = new Date().getFullYear();
 
   return (
@@ -48,7 +50,7 @@ export async function Footer() {
             <InstagramIcon className="w-5 h-5" />
           </a>
           <a
-            href={`https://wa.me/${config.contact.whatsapp}`}
+            href={christmasWhatsAppUrl(locale)}
             target="_blank"
             rel="noopener noreferrer"
             aria-label="WhatsApp"

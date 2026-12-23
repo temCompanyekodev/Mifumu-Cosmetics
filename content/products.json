@@ -7,12 +7,15 @@
     "cat_fr": "Croissance capillaire",
     "desc_es": "Crecimiento, nutrición y fuerza en cada gota\n✨\nEl Aceite Crece Pelo de MIFUMU ha sido formulado para estimular el crecimiento saludable del cabello mientras nutre profundamente el cuero cabelludo y fortalece la fibra capilar.\nSu mezcla de aceites naturales y polvos ayurvédicos ayuda a reducir la rotura, mejorar la densidad y devolver el brillo natural al cabello seco, débil o maltratado.\nPara todo tipo de cabello: cabellos afro, curly, rizados, mixtos o en transición.\nBeneficios\nFavorece el crecimiento del cabello\nFortalece desde la raíz\nReduce la caída por rotura\nNutre y aporta brillo\nAyuda a mantener el cuero cabelludo sano\nIdeal para:\nCabello seco, quebradizo, con poca densidad o crecimiento lento.",
     "desc_fr": "Croissance, nutrition et force dans chaque goutte\n✨\nL’huile Crece Pelo de MIFUMU a été formulée pour stimuler la croissance saine des cheveux tout en nourrissant profondément le cuir chevelu et en renforçant la fibre capillaire.\nSon mélange d’huiles naturelles et de poudres ayurvédiques aide à réduire la casse, améliorer la densité et redonner l’éclat naturel aux cheveux secs, faibles ou abîmés.\nPour tous types de cheveux : cheveux afro, bouclés, frisés, mixtes ou en transition.\nBienfaits\nFavorise la croissance des cheveux\nRenforce depuis la racine\nRéduit la chute due à la casse\nNourrit et apporte de la brillance\nAide à maintenir un cuir chevelu sain\nIdéal pour :\nCheveux secs, cassants, à faible densité ou à croissance lente.",
-    "price_eur": 18,
-    "price_mad": 160,
-    "price_fcfa": 12000,
+    "price_eur": 13.5,
+    "price_mad": 120,
+    "price_fcfa": 9000,
     "img": "vitrina_mifumu/1779274762_6a0d940a51a3d.webp",
     "stock": 1,
-    "active": true
+    "active": true,
+    "original_price_eur": 18,
+    "original_price_mad": 160,
+    "original_price_fcfa": 12000
   },
   {
     "id": 4,
@@ -22,12 +25,15 @@
     "cat_fr": "Anti-chute",
     "desc_es": "El impulso diario que tu cuero cabelludo necesita\nEl Tónico Capilar de MIFUMU revitaliza el cuero cabelludo y ayuda a fortalecer el cabello desde la raíz.\nSu fórmula ligera refresca, hidrata y estimula, creando el ambiente ideal para un crecimiento más fuerte y saludable.\nPerfecto para usar diariamente sin dejar sensación grasa.\nBeneficios\nDetiene la caída del cabello\nRefresca e hidrata el cuero cabelludo\nAyuda a estimular el crecimiento\nFortalece raíces débiles\nReduce la sensación de sequedad y picor\nFórmula ligera y de rápida absorción\nIdeal para:\nTodo tipo de cabello, especialmente cabello con caída o debilitado.",
     "desc_fr": "Le boost quotidien dont ton cuir chevelu a besoin\n✨\nLe Tonic Capillaire de MIFUMU revitalise le cuir chevelu et aide à renforcer les cheveux dès la racine.\nSa formule légère rafraîchit, hydrate et stimule, créant un environnement idéal pour une croissance plus forte et plus saine.\nParfait pour une utilisation quotidienne sans laisser de sensation grasse.\nBienfaits\nStoppe la chute des cheveux\nRafraîchit et hydrate le cuir chevelu\nAide à stimuler la croissance\nRenforce les racines faibles\nRéduit la sécheresse et les démangeaisons\nFormule légère et à absorption rapide\nIdéal pour :\nTous types de cheveux, surtout les cheveux sujets à la chute ou affaiblis.",
-    "price_eur": 15,
-    "price_mad": 130,
-    "price_fcfa": 10000,
+    "price_eur": 11.25,
+    "price_mad": 97.5,
+    "price_fcfa": 7500,
     "img": "vitrina_mifumu/1779274909_6a0d949d3d012.webp",
     "stock": 1,
-    "active": true
+    "active": true,
+    "original_price_eur": 15,
+    "original_price_mad": 130,
+    "original_price_fcfa": 10000
   },
   {
     "id": 5,
@@ -37,12 +43,15 @@
     "cat_fr": "Nettoyage capillaire",
     "desc_es": "Limpieza suave que respeta tu cabello\n🥥\nEl Champú de MIFUMU limpia delicadamente mientras hidrata y protege el cabello natural.\nElimina impurezas y acumulación sin resecar, dejando el cabello limpio, suave y preparado para recibir hidratación.\nDiseñado especialmente para mantener el equilibrio del cabello.\nBeneficios\nLimpia sin resecar\nAyuda a mantener la hidratación natural\nDeja el cabello suave y manejable\nAporta frescura y brillo\nIdeal para uso frecuente\nIdeal para: todo tipo de cabello\nCabello seco, rizado, afro, mixto, liso, maltratado",
     "desc_fr": "Nettoyage doux qui respecte tes cheveux\n🥥\nLe shampooing MIFUMU nettoie délicatement tout en hydratant et en protégeant les cheveux naturels.\nIl élimine les impuretés et les accumulations sans dessécher, laissant les cheveux propres, doux et prêts à recevoir l’hydratation.\nConçu spécialement pour maintenir l’équilibre des cheveux.\nBienfaits\nNettoie sans dessécher\nAide à maintenir l’hydratation naturelle\nLaisse les cheveux doux et faciles à coiffer\nApporte fraîcheur et brillance\nIdéal pour un usage fréquent\nIdéal pour :\nTous types de cheveux\nCheveux secs, bouclés, afro, mixtes, lisses, abîmés",
-    "price_eur": 13,
-    "price_mad": 110,
-    "price_fcfa": 8000,
+    "price_eur": 9.75,
+    "price_mad": 82.5,
+    "price_fcfa": 6000,
     "img": "vitrina_mifumu/1779275242_6a0d95ea4486a.webp",
     "stock": 1,
-    "active": true
+    "active": true,
+    "original_price_eur": 13,
+    "original_price_mad": 110,
+    "original_price_fcfa": 8000
   },
   {
     "id": 6,
@@ -52,12 +61,15 @@
     "cat_fr": "Après-shampoing",
     "desc_es": "Suavidad instantánea y desenredo fácil\n✨\nEl Acondicionador de MIFUMU hidrata profundamente mientras suaviza y facilita el desenredo.\nSu fórmula nutritiva ayuda a reducir el frizz, mejorar la elasticidad y dejar el cabello más sedoso y manejable.\nPerfecto para mantener el cabello hidratado y protegido día tras día.\nBeneficios\nFacilita el desenredo\nAporta suavidad y brillo\nReduce el frizz\nMejora la manejabilidad\nAyuda a prevenir la rotura\nIdeal para:\nTodo tipo de cabello\nCabello seco, enredado o con falta de hidratación",
     "desc_fr": "Douceur instantanée et démêlage facile\n✨\nL’après-shampoing MIFUMU hydrate en profondeur tout en adoucissant et facilitant le démêlage.\nSa formule nourrissante aide à réduire les frisottis, améliorer l’élasticité et laisser les cheveux plus soyeux et faciles à coiffer.\nParfait pour garder les cheveux hydratés et protégés jour après jour.\nBienfaits\nFacilite le démêlage\nApporte douceur et brillance\nRéduit les frisottis\nAméliore la maniabilité\nAide à prévenir la casse\nIdéal pour :\nTous types de cheveux\nCheveux secs, emmêlés ou en manque d’hydratation",
-    "price_eur": 12,
-    "price_mad": 120,
-    "price_fcfa": 9000,
+    "price_eur": 9,
+    "price_mad": 90,
+    "price_fcfa": 6750,
     "img": "vitrina_mifumu/1779275405_6a0d968de2af0.webp",
     "stock": 1,
-    "active": true
+    "active": true,
+    "original_price_eur": 12,
+    "original_price_mad": 120,
+    "original_price_fcfa": 9000
   },
   {
     "id": 7,
@@ -67,12 +79,15 @@
     "cat_fr": "Réparation profonde",
     "desc_es": "Reparación profunda para un cabello más fuerte\n✨\nLa Mascarilla Capilar de MIFUMU ofrece una nutrición intensa que ayuda a restaurar la suavidad, fuerza y elasticidad del cabello.\nPenetra profundamente en la fibra capilar para reparar el cabello seco, dañado o quebradizo.\nUn tratamiento esencial para devolver vida y movimiento al cabello.\nBeneficios\nNutrición profunda\nAyuda a reparar el cabello dañado\nFortalece y suaviza\nMejora la elasticidad\nReduce la sequedad y la rotura\nIdeal para:\nTodo tipo de cabello\nCabello seco, maltratado, teñido, quebradizo, alisado",
     "desc_fr": "Réparation profonde pour des cheveux plus forts\n✨\nLe masque capillaire MIFUMU offre une nutrition intense qui aide à restaurer la douceur, la force et l’élasticité des cheveux.\nIl pénètre en profondeur dans la fibre capillaire pour réparer les cheveux secs, abîmés ou cassants.\nUn soin essentiel pour redonner vie et mouvement aux cheveux.\nBienfaits\nNutrition profonde\nAide à réparer les cheveux abîmés\nRenforce et adoucit\nAméliore l’élasticité\nRéduit la sécheresse et la casse\nIdéal pour :\nTous types de cheveux\nCheveux secs, abîmés, colorés, cassants, lissés",
-    "price_eur": 18,
-    "price_mad": 160,
-    "price_fcfa": 12000,
+    "price_eur": 13.5,
+    "price_mad": 120,
+    "price_fcfa": 9000,
     "img": "vitrina_mifumu/1779275551_6a0d971f955a1.webp",
     "stock": 1,
-    "active": true
+    "active": true,
+    "original_price_eur": 18,
+    "original_price_mad": 160,
+    "original_price_fcfa": 12000
   },
   {
     "id": 8,
@@ -82,12 +97,15 @@
     "cat_fr": "Hydratation quotidienne",
     "desc_es": "Hidratación diaria sin sensación pesada\n✨\nLa Crema Hidratante de MIFUMU mantiene el cabello suave, definido e hidratado durante todo el día.\nSu textura ligera ayuda a controlar el frizz, aportar definición y conservar la humedad natural del cabello sin apelmazarlo, rizos definidos, cabello flexible y lleno de vida.\nBeneficios\nHidrata y suaviza\nAyuda a definir rizos y ondas\nReduce el frizz\nAporta brillo natural\nNo deja sensación pesada\nIdeal para:\nTodo tipo de cabello 🥥\nCabello rizado, afro, seco o con necesidad de hidratación diaria",
     "desc_fr": "Hydratation quotidienne sans sensation lourde\n✨\nLa crème hydratante MIFUMU garde les cheveux doux, définis et hydratés tout au long de la journée.\nSa texture légère aide à contrôler les frisottis, apporter de la définition et conserver l’humidité naturelle des cheveux sans les alourdir, boucles définies, cheveux flexibles et pleins de vie.\nBienfaits\nHydrate et adoucit\nAide à définir les boucles et ondulations\nRéduit les frisottis\nApporte une brillance naturelle\nNe laisse pas de sensation lourde\nIdéal pour :\nTous types de cheveux 🥥\nCheveux bouclés, afro, secs ou ayant besoin d’hydratation quotidienne",
-    "price_eur": 10,
-    "price_mad": 80,
-    "price_fcfa": 6000,
+    "price_eur": 7.5,
+    "price_mad": 60,
+    "price_fcfa": 4500,
     "img": "vitrina_mifumu/1779279367_6a0da60749ce6.webp",
     "stock": 1,
-    "active": true
+    "active": true,
+    "original_price_eur": 10,
+    "original_price_mad": 80,
+    "original_price_fcfa": 6000
   },
   {
     "id": 9,
@@ -97,12 +115,15 @@
     "cat_fr": "Hydratation quotidienne",
     "desc_es": "Hidratación diaria sin sensación pesada\n✨\nLa Crema Hidratante de MIFUMU mantiene el cabello suave, definido e hidratado durante todo el día.\nSu textura ligera ayuda a controlar el frizz, aportar definición y conservar la humedad natural del cabello sin apelmazarlo, rizos definidos, cabello flexible y lleno de vida.\nBeneficios\nHidrata y suaviza\nAyuda a definir rizos y ondas\nReduce el frizz\nAporta brillo natural\nNo deja sensación pesada\nIdeal para:\nTodo tipo de cabello 🥥\nCabello rizado, afro, seco o con necesidad de hidratación diaria",
     "desc_fr": "Hydratation quotidienne sans sensation lourde\n✨\nLa crème hydratante MIFUMU garde les cheveux doux, définis et hydratés tout au long de la journée.\nSa texture légère aide à contrôler les frisottis, apporter de la définition et conserver l’humidité naturelle des cheveux sans les alourdir, boucles définies, cheveux flexibles et pleins de vie.\nBienfaits\nHydrate et adoucit\nAide à définir les boucles et ondulations\nRéduit les frisottis\nApporte une brillance naturelle\nNe laisse pas de sensation lourde\nIdéal pour :\nTous types de cheveux 🥥\nCheveux bouclés, afro, secs ou ayant besoin d’hydratation quotidienne",
-    "price_eur": 18,
-    "price_mad": 160,
-    "price_fcfa": 10000,
+    "price_eur": 13.5,
+    "price_mad": 120,
+    "price_fcfa": 7500,
     "img": "vitrina_mifumu/1779279529_6a0da6a9d45db.webp",
     "stock": 1,
-    "active": true
+    "active": true,
+    "original_price_eur": 18,
+    "original_price_mad": 160,
+    "original_price_fcfa": 10000
   },
   {
     "id": 10,
